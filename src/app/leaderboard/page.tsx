@@ -28,7 +28,7 @@ const playerData = [
     {
         name: "Sayak Kumar Bose",
         score: 84,
-        image: "/avatar1.png",
+        image: "/avatar2.png",
     },
     {
         name: "Kuntal Sadhukhan",

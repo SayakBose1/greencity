@@ -53,8 +53,8 @@ GreenPulse combines cutting-edge technology with sustainability goals to build s
 
 1. Clone the repo:
 ```
-git clone https://github.com/Raktim-Mitra/greencity
-cd greenpulse
+git clone https://github.com/SayakBose1/greencity.git
+cd greencity
 ```
 
 
